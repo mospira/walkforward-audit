@@ -1,0 +1,5 @@
+interface:
+  display_name: "Walk-Forward Leakage Auditor"
+  short_description: "Find leakage risks in time-based ML tests"
+  default_prompt: "Use $walk-forward-leakage-auditor to audit this walk-forward backtest for leakage and faulty evaluation logic."
+
